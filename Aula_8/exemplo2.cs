@@ -1,0 +1,10 @@
+double n1, n2, n3, media;
+
+Console.WriteLine("Digite suas notas separadas por enter: ");
+n1=double.Parse(Console.ReadLine());
+n2=double.Parse(Console.ReadLine());
+n3=double.Parse(Console.ReadLine());
+
+media=(n1+n2+n3)/3;
+
+Console.WriteLine($"Sua média é {media}.");
