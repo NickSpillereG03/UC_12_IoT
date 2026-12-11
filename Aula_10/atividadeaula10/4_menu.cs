@@ -26,7 +26,7 @@ do
                 f = t * 1.8 + 32;
 
                 Console.WriteLine($"Sua temperatura em Fahrenheit é {f}F.");
-                return;
+                break;
             };
 
         case 2:
@@ -38,7 +38,7 @@ do
                 {
                     Console.WriteLine($"{n} x {i} = {n * i}");
                 };
-                return;
+                break;
             };
 
         case 3:
@@ -58,7 +58,7 @@ do
                 {
                     Console.WriteLine("Os dois números são iguais");
                 };
-                return;
+                break;
             };
 
             case 4:
@@ -74,7 +74,7 @@ do
                         "necessita que o valor de a " +
                         "seja diferente de 0");
 
-                    return;
+                    break;
                 }
 
 
@@ -108,12 +108,12 @@ do
                     Console.WriteLine($"x1 = {x1.Real} + {x1.Imaginary}i");
                     Console.WriteLine($"x2 = {x2.Real} - {-x2.Imaginary}i");
                 }
-                return;
+                break;
             };
         default:
             {
                 Console.WriteLine("Opção inválida");
-                return;
+                break;
             };
         
     };
@@ -121,4 +121,3 @@ do
 } while (menu != 0);
 
 Console.WriteLine("Até logo!");
-return;
